@@ -1,0 +1,15 @@
+{
+  "name": "blocksense-price-feed-consumer",
+  "version": "1.0.0",
+  "description": "Simple dApp to fetch Blocksense price feeds on Aurora Testnet",
+  "main": "index.html",
+  "scripts": {
+    "start": "npx http-server . -p 3000"
+  },
+  "dependencies": {
+    "ethers": "^6.8.0"
+  },
+  "devDependencies": {
+    "http-server": "^14.1.1"
+  }
+}
